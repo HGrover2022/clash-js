@@ -1,0 +1,16 @@
+payload:
+  - DOMAIN-SUFFIX,userlocation.googleapis.com
+  - DOMAIN-SUFFIX,locationhistory-pa.googleapis.com
+  - DOMAIN-SUFFIX,geomobileservices-pa.googleapis.com
+  - DOMAIN-SUFFIX,location.googleapis.com
+  - DOMAIN-SUFFIX,locationreporting.googleapis.com
+  - DOMAIN-SUFFIX,locationhistory.googleapis.com
+  - DOMAIN-SUFFIX,locationsharing.googleapis.com
+  - DOMAIN-SUFFIX,geolocation.googleapis.com
+  - DOMAIN-SUFFIX,semanticlocation.googleapis.com
+  - DOMAIN-SUFFIX,semanticlocationhistory.googleapis.com
+  - DOMAIN-SUFFIX,timeline.google.com
+  - DOMAIN-SUFFIX,location.google.com
+  - DOMAIN-SUFFIX,loc.google.com
+  - DOMAIN-SUFFIX,gls.google.com
+  - DOMAIN-SUFFIX,supl.google.com

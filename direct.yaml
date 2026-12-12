@@ -21,3 +21,6 @@ payload:
   # Tailscale 组网
   - IP-CIDR,100.64.0.0/10,no-resolve
   - DOMAIN-SUFFIX,ts.net
+  # Windows 网络连通性检测 (NCSI)，防止被 microsoft 代理规则截走导致任务栏假离线
+  - DOMAIN-SUFFIX,msftconnecttest.com
+  - DOMAIN-SUFFIX,msftncsi.com
